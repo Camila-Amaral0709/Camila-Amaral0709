@@ -10,7 +10,7 @@ Meu foco é transformar problemas operacionais reais em soluções práticas uti
 
 ### 🚀 Projeto em destaque
 
-#### [Garimpo Certo](https://github.com/atumbicamila-glitch/garimpo-certo)
+#### [Garimpo Certo](https://github.com/Camila-Amaral0709/garimpo-certo)
 
 *Escolha melhor. Divulgue certo.*
 
@@ -20,7 +20,7 @@ Plataforma de inteligência de dados, monitoramento automatizado e apoio à toma
 - **Diferencial técnico:** integração com API GraphQL da Shopee, automação em Linux, persistência em SQLite e análise de compatibilidade entre anúncios utilizando Google Gemini.
 - **Desenvolvimento:** projeto construído com auxílio de ferramentas de IA, envolvendo concepção do produto, definição de requisitos, regras de negócio, investigação de erros e validação funcional.
 
-🔗 [Ver código e documentação](https://github.com/atumbicamila-glitch/garimpo-certo)
+🔗 [Ver código e documentação](https://github.com/Camila-Amaral0709/garimpo-certo)
 
 🌐 [Acessar demonstração interativa](https://demo.garimpocerto.tech)
 
